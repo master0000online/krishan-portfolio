@@ -394,7 +394,7 @@ function App() {
 
         <div className="contact-item">
           <span className="contact-icon">⌖</span>
-          <span><small>LOCATION</small><strong>Avissawella, Sri Lanka · Remote</strong></span>
+          <span><small>LOCATION</small><strong>Avissawella, Sri Lanka </strong></span>
         </div>
 
         <a href="https://www.linkedin.com/in/krishan-madhushanka-516503329" target="_blank" rel="noreferrer" className="contact-item">
